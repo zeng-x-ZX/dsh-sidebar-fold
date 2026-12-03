@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Sidebar panel fold",
+    "description": "Adds a fold switch under New session that collapses the plugin, schedule and context panel entries, leaving the sidebar with New session plus workspaces. The fold state is remembered locally and survives restarts and upgrades.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "name": "dsh-sidebar-fold",
+  "version": "1.0.0",
+  "description": "Fold the DSH sidebar's global panel list (plugins, plugin market, schedules, context, HyperFrames…) into one collapsible row, leaving New session and workspaces. The fold state is remembered locally and survives restarts and host upgrades.",
+  "type": "module",
+  "license": "MIT",
+  "icon": "icon.svg",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek",
+    "harness",
+    "sidebar",
+    "ui",
+    "compact"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zeng-x-ZX/dsh-sidebar-fold.git"
+  },
+  "homepage": "https://github.com/zeng-x-ZX/dsh-sidebar-fold",
+  "engines": {
+    "dsh": ">=0.2.0 <0.3.0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
